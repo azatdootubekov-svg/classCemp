@@ -1,0 +1,568 @@
+* {
+  padding: 0;
+  margin: 0;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+  background: #100e14;
+}
+
+.BodyHeader {
+  background-color: white;
+  padding: 30px;
+  .header {
+    display: flex;
+    justify-content: space-between;
+    .CLASS {
+      display: flex;
+      gap: 70px;
+      h1 {
+        font-weight: 900;
+        font-size: 30px;
+        line-height: 21.6px;
+        color: #000000;
+      }
+      h3 {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 21.6px;
+        color: #000000;
+      }
+    }
+
+    .Sign {
+      display: flex;
+      gap: 70px;
+      h3 {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 21.6px;
+        color: #000000;
+      }
+    }
+  }
+}
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  margin-top: 100px;
+  h1 {
+    font-weight: 400;
+    font-size: 63px;
+    line-height: 73px;
+  }
+
+  .btt {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    button {
+      font-weight: 400;
+      font-size: 23px;
+      line-height: 26.4px;
+      background: #ff4343;
+      border: none;
+      border-radius: 10px;
+      margin: 0px 470px;
+      padding: 20px 60px;
+    }
+    h3 {
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+    }
+  }
+  .laptopMAN {
+    position: relative;
+  }
+
+  .phoneMAN {
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+}
+
+.heroTWO {
+  display: flex;
+  gap: 170px;
+  align-items: center;
+  margin-top: 30px;
+  .Shoot {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    h1 {
+      font-weight: 400;
+      font-size: 58px;
+      line-height: 70.4px;
+    }
+
+    p {
+      font-weight: 400;
+      font-size: 26px;
+      line-height: 37.8px;
+    }
+  }
+
+  .intoFoto {
+    position: relative;
+    top: 100px;
+  }
+  .PhoneMan2 {
+    position: absolute;
+    left: 300px;
+    bottom: 50px;
+  }
+}
+
+.herothree {
+  display: flex;
+  gap: 150px;
+  margin-top: 250px;
+
+  .Lemone {
+    position: relative;
+  }
+
+  .framework {
+    position: absolute;
+    top: 0;
+    right: 0;
+  }
+
+  .Enrich {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    h1 {
+      font-weight: 400;
+      font-size: 58px;
+      line-height: 70.4px;
+    }
+
+    p {
+      font-weight: 400;
+      font-size: 26px;
+      line-height: 37.8px;
+    }
+    span {
+      font-weight: 900;
+      font-size: 30px;
+      line-height: 37.8px;
+    }
+  }
+}
+
+.heroFor {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 300px;
+  .Add {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    h1 {
+      font-weight: 400;
+      font-size: 54px;
+      line-height: 70.4px;
+    }
+
+    p {
+      font-weight: 400;
+      font-size: 27px;
+      line-height: 37.8px;
+    }
+
+    span {
+      font-weight: 900;
+      font-size: 30px;
+      line-height: 37.8px;
+    }
+  }
+}
+
+.heroFive {
+  display: flex;
+  gap: 150px;
+  margin-top: 200px;
+  .TikTok {
+    position: relative;
+  }
+  .YouTitle {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+
+  .Share {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    h1 {
+      font-weight: 400;
+      font-size: 58px;
+      line-height: 70.4px;
+    }
+
+    p {
+      font-weight: 400;
+      font-size: 25px;
+      line-height: 37.8px;
+    }
+
+    span {
+      font-weight: 900;
+      font-size: 30px;
+      line-height: 37.8px;
+    }
+  }
+}
+
+.heroBest {
+  .Trusted {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 100px;
+    gap: 20px;
+    h1 {
+      font-weight: 400;
+      font-size: 61px;
+      line-height: 83.2px;
+    }
+
+    p {
+      font-weight: 400;
+      font-size: 26px;
+      line-height: 37.8px;
+      text-align: center;
+    }
+  }
+
+  .ForFOTO {
+    display: flex;
+    gap: 10px;
+    .FOTO {
+      margin-top: 50px;
+      .MAN {
+        position: relative;
+      }
+
+      .Video {
+        position: absolute;
+        bottom: 50px;
+        left: 40px;
+        h1 {
+          font-weight: 900;
+          font-size: 29px;
+          line-height: 34.8px;
+          text-align: center;
+        }
+
+        h3 {
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 24px;
+          text-align: center;
+        }
+      }
+    }
+  }
+}
+
+.heroSIX {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 90px;
+  margin-top: 500px;
+  .Async {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    h5 {
+      font-weight: 400;
+      font-size: 22px;
+      line-height: 24px;
+      color: #8bffb0;
+      text-align: center;
+    }
+
+    h1 {
+      font-weight: 400;
+      font-size: 58px;
+      line-height: 83.2px;
+      text-align: center;
+    }
+
+    p {
+      font-weight: 400;
+      line-height: 39.2px;
+      text-align: center;
+    }
+  }
+
+  .FON {
+    position: relative;
+  }
+
+  .All {
+    position: absolute;
+
+    top: 0;
+  }
+}
+
+.heroTeach {
+  margin-top: 400px;
+  .Waht {
+    position: relative;
+    bottom: 830px;
+    background: #1d1b24;
+    margin: 0px 100px;
+    padding: 60px 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    border-radius: 20px;
+    h1 {
+      font-weight: 400;
+      font-size: 63px;
+      line-height: 91px;
+      text-align: center;
+    }
+
+    p {
+      font-weight: 400;
+      font-size: 27px;
+      line-height: 36.4px;
+      text-align: center;
+    }
+
+    button {
+      display: flex;
+      gap: 20px;
+      background: #ff4343;
+      text-align: center;
+      font-weight: 400;
+      font-size: 23px;
+      line-height: 26.4px;
+      align-items: center;
+      margin: 0px 380px;
+      padding: 20px;
+      border: none;
+    }
+  }
+  .WOMAN {
+    position: relative;
+    bottom: 20px;
+    right: 40px;
+  }
+
+  .BACK {
+    position: absolute;
+    top: 370px;
+  }
+  .Lesson {
+    position: absolute;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    bottom: 150px;
+    left: 450px;
+    h1 {
+      font-weight: 700;
+      font-size: 42px;
+      line-height: 48.84px;
+      text-align: center;
+    }
+
+    h5 {
+      font-weight: 400;
+      font-size: 23px;
+      line-height: 30px;
+      text-align: center;
+    }
+  }
+}
+
+.heroCourses {
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+  h1 {
+    font-weight: 400;
+    font-size: 58px;
+    line-height: 70.4px;
+  }
+
+  .TwoFon {
+    display: flex;
+    gap: 50px;
+    .Grean {
+      position: relative;
+      .Pre {
+        position: absolute;
+        display: flex;
+        gap: 10px;
+        left: 470px;
+        bottom: 30px;
+        h3 {
+          font-weight: 400;
+          font-size: 19px;
+          line-height: 20px;
+        }
+      }
+
+      .GoinG {
+        position: absolute;
+        bottom: 140px;
+        left: 270px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        h1 {
+          font-weight: 400;
+          font-size: 29px;
+          line-height: 36px;
+        }
+
+        p {
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 22px;
+        }
+      }
+      .MANfonGG {
+        position: absolute;
+        top: 1px;
+      }
+      .SMOE {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        position: absolute;
+        bottom: 10px;
+        left: 20px;
+        .YouTube {
+          display: flex;
+          gap: 10px;
+          align-items: center;
+        }
+      }
+    }
+
+    .Grean {
+      position: relative;
+      .Pre {
+        position: absolute;
+        display: flex;
+        gap: 10px;
+        left: 470px;
+        bottom: 30px;
+        h3 {
+          font-weight: 400;
+          font-size: 19px;
+          line-height: 20px;
+        }
+      }
+
+      .Learn {
+        position: absolute;
+        bottom: 240px;
+        left: 270px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        h1 {
+          font-weight: 400;
+          font-size: 29px;
+          line-height: 36px;
+        }
+
+        p {
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 22px;
+        }
+      }
+      .MANfonGG {
+        position: absolute;
+        top: 1px;
+      }
+      .SMOE {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        position: absolute;
+        bottom: 10px;
+        left: 20px;
+        .YouTube {
+          display: flex;
+          gap: 10px;
+          align-items: center;
+        }
+      }
+    }
+  }
+}
+.BoDD {
+  background-color: black;
+  .footer {
+    margin-top: 200px;
+    display: flex;
+    gap: 150px;
+    /* background-color: black; */
+    padding: 190px 0px 70px 0px;
+    h1 {
+      font-weight: 900;
+      font-size: 50px;
+      line-height: 20px;
+    }
+
+    .Product {
+      display: flex;
+      gap: 110px;
+
+      .Company {
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+        h3 {
+          font-weight: 600;
+          font-size: 30px;
+          line-height: 20px;
+        }
+        .Create {
+          h2 {
+            font-weight: 400;
+            font-size: 20px;
+            line-height: 40px;
+          }
+        }
+      }
+    }
+
+    .Insta {
+      display: flex;
+      gap: 10px;
+    }
+  }
+}
